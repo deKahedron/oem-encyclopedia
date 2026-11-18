@@ -17,7 +17,7 @@ Anya Orváes is an adventurer and the current quartermaster of the [[Harpers]] G
 > Affiliations -> [[Harpers]]
 > 
 > // Appearances
-> 
+> [[Scars that Rhyme]] (NPC)
 ### Adventuring career
 Anya fled her home in her youth, having been shunned by her family for her tiefling nature.
 

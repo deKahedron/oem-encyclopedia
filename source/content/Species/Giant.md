@@ -41,7 +41,7 @@ In the current age, the few giants who remain alive and active are mostly solita
 * [[Fomorian]]
 * [[Grünwen]]
 * [[Ilfje|Ilfje the Eternal]]
-* [[Parabakos]]
+* [[Nynjorn]]
 * [[Sindri Surtrsen]]
 * [[Snurre|King Snurre]]
 * [[Toreneas|Queen Toreneas]]

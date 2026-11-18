@@ -1,7 +1,7 @@
 > [!info] Spoiler warning!
 > This page contains information that is unknown to most characters within the world of [[Oem]]. Read at your own risk, if you are playing a character that knows this information or if the information on this page is needed to inform how you play your character.
 
-The druids are a [[Magic|magical]] continent-spanning network of individuals who can commune and control plants and beasts as well as transform into animal form.
+The druids are a continent-spanning [[Magic|magical]] network of individuals who can commune with and control plants and beasts as well as transform into animal form.
 > [!infobox] Druid
 > ![](https://obsidian.md/images/2023-06-logo.png)
 > 
@@ -24,7 +24,7 @@ Every druid is the host to a node of [[Egregore|egregore]]. This fungus subconsc
 
 Druids are able to recognise each other instinctively. Wild animals are also able to recognise druids and are more likely to be friendly towards them.
 
-The fungal network also imbues the druid with magical knowledge. Every druid is able to communicate in [[Druidic (Language)|Druidic]], the language of the spores. Many druids also gain the ability to cast [[Druidic Magic|druidic spells]], some of which are only known by the network.
+The fungal network also bestows the druid with magical knowledge. Every druid is able to communicate in [[Druidic (Language)|Druidic]], the language of the spores. Many druids also gain the ability to cast [[Druidic Magic|druidic spells]], some of which are only known by the network.
 
 All of the fungal influences on a druid's mind are entirely subconscious. Most druids live their entire lives without knowing what egregore is.
 ### Death and rebirth
@@ -39,7 +39,7 @@ Druids find the feeling of iron unpleasant on their skin. Touching iron feels li
 Throughout history, the druids have enacted secret plots to sabotage great technological and magical civilizations. Some of the most prominent attacks include:
 * Dispelling crucial *Teleportation Circles* to sabotage resource extraction operations.
 * The murder of [[Bember Locksilver|Lord Bember Locksilver]], a wealthy nobleman who was trying to tear down a great forest in the [[The Pale Blot|Pale Blot]]. After killing him, he was reincarnated into a new form, from which he was unable to be restored.
-* [[Great Humbling|The Great Humbling]]. The druids destroyed the entirety of Nadiria in collaboration with the [[Chalican|chalicans]]. The chalicans alone took the blame for the event.
+* [[Great Humbling|The Great Humbling]]. The druids destroyed the entirety of Nadiria in collaboration with the [[Chalican|chalicans]]. The chalicans alone took were blamed for the event.
 * Working to undermine the [[The Six Liches|Six Liches]] of [[Arcaxius]], eventually contributing to their downfall.
 ### D'ruuda
 On very rare occasions, the druids have acted in unison to achieve a single goal, coordinating across the continent. Often, these actions have been in response to astral alignments or to perform rituals that seem pointless to outsiders.

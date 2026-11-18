@@ -12,7 +12,7 @@ We need heroes today, not legends.
 > Adventurers present -> [[Maximilan Rudorof]], [[Flaakia]]
 > Start date -> 8th Widsday of Autumn, 3438
 > Locations -> [[Iacça]]
-> Next Session -> 
+> Next Session -> [[Harpers-002 - The Hazing]]
 ### Debrief
 [[Maximilan Rudorof|Maximilan]] has reported on the situation. He and [[Flaakia]] are safe and are currently organising shelter for the [[Iacça|village’s]] survivors.
 
