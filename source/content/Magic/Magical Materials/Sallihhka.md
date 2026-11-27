@@ -2,7 +2,7 @@ Sallihhka, (also known as *Pulp Bronze* or *Bronzewood*) is a [[Magical Material
 
 The thri-kreen are naturally able to produce a thin, paper-like substance by chewing wood pulp, much like wasps. By laminating dozens of layers of this paper and holistically imprinting the structure with its desired shape, the end result is an incredibly hard material.
 
-Despite having evolved entirely separate from any [[Gith|gith]] influence, the similarities in the forging processes make it behave somewhat like [[Enactine|enactine]]. Wielding a sallihhka item is a unique experience: because the idea of the item is psychically imbued within itself, the item "knows" what it is supposed to be and how it is supposed to be used. Using it for anything else can cause a nauseating sensation.
+Despite having evolved entirely separate from any [[Githzerai|gith]] influence, the similarities in the forging processes make it behave somewhat like [[Enactine|enactine]]. Wielding a sallihhka item is a unique experience: because the idea of the item is psychically imbued within itself, the item "knows" what it is supposed to be and how it is supposed to be used. Using it for anything else can cause a nauseating sensation.
 
 Sallihhka items are famously easy to enchant, and have been known to spontaneously acquire [[Magic|magical]] properties in response to very intense thoughts and feelings of their wielders.
 

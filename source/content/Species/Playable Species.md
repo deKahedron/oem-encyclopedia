@@ -10,7 +10,8 @@ This is a list of all the playable species in the [[Oem]] setting. If you want t
 * [[Firbolg]]. Large guardians of the wild who hide from more metropolitan folk.
 * [[Gallivespian]]. Minute humanoids with venomous spurs on their feet.
 * [[Genasi]]. Humanoids of any species blessed with elemental power.
-* [[Gith]]. Pilgrims of a distant plane, all but extinct on Oem.
+* [[Githyanki]]. Psychic warriors who wield their emotions as an ode to free will.
+* [[Githzerai]]. Pilgrims of a distant plane, all but extinct on Oem.
 * [[Giff]]. Hippo-faced warriors descended from Maruk experiments.
 * [[Gnome]]. Clever, collaborative little tricksters who built the largest empire in living memory.
 * [[Goblin]]. One of the most populous and misrepresented peoples on the continent.

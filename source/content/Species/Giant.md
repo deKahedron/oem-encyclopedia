@@ -27,7 +27,7 @@ Some remnants still linger, deep in the [[Underdark]] or in sealed vaults. Some 
 ### The Ordning *(El Estamento)*
 Giant society is organised in a linear caste system, called the Ordning. Storm giants rank the highest, followed by cloud giants, fire giants, frost giants, stone giants, hill giants and finally giantkin such as ettins and [[Ogre|ogres]]. All non-giants are considered beneath the Ordning, and undeserving of any respect until they prove themselves otherwise.
 
-Within each race of giants, different qualities are taken into consideration when determining who outranks who in the Ordning. Storm giants value omens that surround them, cloud giants value ostentatious wealth, fire giants skill at craft, frost giants brute strength, stone giants artistry and hill giants value only raw size.
+Within each race of giants, different qualities are taken into consideration when determining who outranks who in the Ordning. Storm giants value omens that surround them, cloud giants value ostentatious wealth, fire giants skill at craft, frost giants brute strength, stone giants artistry and hill giants only raw size.
 
 All giants are expected to show reverence to anyone higher up than them in the Ordning.
 ##### Maat and Maug

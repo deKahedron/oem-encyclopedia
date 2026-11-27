@@ -6,7 +6,7 @@
 > Start date -> 7th Goldsday of Autumn, 3438
 > Locations -> [[Newhearth]]
 > Prev. Session -> [[StR-004 - Research & Relaxation, part 1|Research & Relaxation, part 1]]
-> Next Session -> 
+> Next Session -> [[StR-006 - Manners]]
  
 After having destroyed the [[Orb of Dragonkind]], [[Mercy]] and [[Lode]] are left alone for a time in the back room of [[Cassic and Mograve's Trove of Antiquities]]. Mercy pockets Mograve's cane and Lode steals an old facemask.
 

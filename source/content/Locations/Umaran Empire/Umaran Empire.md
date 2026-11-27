@@ -44,8 +44,9 @@ Many noble houses also favour the Archduke over the Emperor, especially [[Arista
 
 However, the continued existence of the empire is in no small part thanks to the Archduke, who enjoys an increased influence in other provinces than he would have without a centralised government to manipulate.
 ### Noble ranks
-* Emperor. Dictates international laws and controls the imperial forces, such as the [[Imperial Rangers]] and [[Imperial Navy]].
-* Marquis/Marchioness. A temporary ruler appointed by the Emperor to oversee a region during a time of war.
-* Duke/Duchess. Ruler of an imperial province.
-* Count/Countess. Hereditary ruler of a city or castle and its vassal towns.
-* Baron/Baroness. Elected ruler of a city or castle and its vassal towns. The level of suffrage by which any given barony choses its leader varies greatly.
+* **Emperor**. Dictates international laws and controls the imperial forces, such as the [[Imperial Rangers]] and [[Imperial Navy]].
+* **Marquis/Marchioness/Marqat**. A temporary ruler appointed by the Emperor to oversee a region during a time of war.
+* **Duke/Duchess/Duqay**. Ruler of an imperial province.
+* **Lord/Lady/Lann**. The ruler of a city or castle and its vassal towns.
+	* **Count/Countess/Countay**. Hereditary ruler of a city or castle and its vassal towns.
+	* **Baron/Baroness/Baronnay**. Elected ruler of a city or castle and its vassal towns. The level of suffrage by which any given barony choses its leader varies greatly.
