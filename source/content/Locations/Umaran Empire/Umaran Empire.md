@@ -50,3 +50,4 @@ However, the continued existence of the empire is in no small part thanks to the
 * **Lord/Lady/Lann**. The ruler of a city or castle and its vassal towns.
 	* **Count/Countess/Countay**. Hereditary ruler of a city or castle and its vassal towns.
 	* **Baron/Baroness/Baronnay**. Elected ruler of a city or castle and its vassal towns. The level of suffrage by which any given barony choses its leader varies greatly.
+* **Sir/Joen/Kel**. A knight, a warrior given legitimacy by a noble of higher rank, who might serve a noble directly or be charged with defending a region as a wandering knight.
