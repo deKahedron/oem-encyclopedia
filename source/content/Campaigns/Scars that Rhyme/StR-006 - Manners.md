@@ -6,7 +6,7 @@
 > Start date -> 9th Crownsday of Autumn, 3438
 > Locations -> [[Newhearth]], [[Castle Sariét]], [[The Rookery]]
 > Prev. Session -> [[StR-005 - Research & Relaxation, part 2|Research & Relaxation, part 2]]
-> Next Session -> 
+> Next Session -> [[StR-007 - Early Upsets|Early Upsets]]
  
 Having recently returned from a small assignment at [[Oncehaven]], [[Lode]] and [[Mercy]] are summoned by [[Jalemey Turrokh]] to a meeting with the senior members of the [[Candleguard]].
 
@@ -34,11 +34,11 @@ Mercy and Lode arrive via the tourney grounds to much fanfare by the musicians a
 
 Mercy and Lode are welcomed as harpers and given rooms in the castle and a place of honour during the evening feast. The two of them relish the discomfort in the racist nobles, as well as the feeling of being untouchable in the current context.
 
-During dinner, an old man "accidentally" spills salt on Lode's arm. As Jenette notices that her Harper friends are present, two late arrivals join the feast. [[Farídice Lathlin|Joen Farídice Lathlin]] of [[Highgale]] and the "Dragonslayer" [[Lu-zyo Hai|Lusio Noven]]. The two of them take seats at the high table: Joen Farídice at the left hand of Lord Desmond and Lusio at the very edge of the table. Jenette overhears Lord Desmond lamenting that Joen Farídice's cousin, [[Didric Lathlin|Count Didric]] could not come. The knight replies that her cousin is busy learning how to rule his city.
+During dinner, an old man "accidentally" spills salt on Lode's arm. As Jenette notices that her Harper friends are present, two late arrivals join the feast. [[Farídice Lathlin|Joen Farídice Lathlin]] of [[Highgale]] and the "Dragonslayer" [[Lu-Zyo Hai|Lusio Noven]]. The two of them take seats at the high table: Joen Farídice at the left hand of Lord Desmond and Lusio at the very edge of the table. Jenette overhears Lord Desmond lamenting that Joen Farídice's cousin, [[Dijdric Lathlin|Count Dijdric]] could not come. The knight replies that her cousin is busy learning how to rule his city.
 
 After dinner, Jenette finds Lode and Mercy's room, excited to meet them again. The two tieflings are careful to ensure that no-one sees Jenette associating with them and are rather charmed by Jenette's naïveté. The noble girl seems to be completely unaware of the blatant racism that her peers are capable of. Speaking in unison, the harpers assure Jenette that she should not mix with them because it could put her in danger.
 
 Jenette then visits Kridix, who is just as surprised to have seen the two and is worried they may be pursuing him for having impersonated a harper. Kridix urges Jenette to remember her father's words: that her actions reflect on her whole house. In that context, Kridix also agrees that it might be dangerous to associate too closely with the tieflings.
 
 
-The following day at dawn, the visitors gather in the tourney grounds for the beginning of the week of contests, games and shows that will lead into the great hunt on Sijmon Rooker's nameday. Donning her armour, [[Merilyn Rooker]] steps into the wood-fenced ring to inaugurate the first act of the event: the open mêlée.
+The following day at dawn, the visitors gather in the tourney grounds for the beginning of the week of contests, games and shows that will lead into the great hunt on Sijmon Rooker's nameday. Donning her armour, [[Merilyn Rooker]] steps into the wood-fenced ring to inaugurate the first act of the event: the closed mêlée.

@@ -16,7 +16,7 @@
 > 
 > Relationships -> Character 1 (relationship)
 > -> Character 2 (relationship)
->Affiliations -> Group (status of affiliation)
+> Affiliations -> Group (status of affiliation)
 > 
 > // Appearances
 > Campaign/Story (PC/NPC/PoV/mentioned)

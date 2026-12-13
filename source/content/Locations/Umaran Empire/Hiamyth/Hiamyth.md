@@ -31,6 +31,7 @@ Hiamyth is the easternmost province in the [[Umaran Empire]]. It spans the land 
 * [[Morrowdraught]]
 * [[Nith Tragaan]]
 * [[Paramare]]
+* [[Sareccia]]
 * [[Stambotza]]
 * [[Stormcross]]
 * [[Tramore]]
@@ -39,6 +40,7 @@ Hiamyth is the easternmost province in the [[Umaran Empire]]. It spans the land 
 * [[Blue Lichen Point]]
 * [[Enskjeld Foundry]]
 * [[Oncehaven]]
+* [[The Rookery]]
 * [[Ulric's Rest]]
 ### History
 Hiamyth was formed in the wake of the conquests of the [[Myth King]], a legendary figure who united modern Hiamyth with a combination of military conquest, diplomacy and [[Divine Magic]]. Before the Myth King, these lands were known as the [[Second Ostorian Empire]], [[Siara]], the [[Court of Silk]], the [[Court of Wine]] and the [[Court of Flowers]].

@@ -7,6 +7,5 @@ Supporters of the orthodox cause can find refuge in the underwater protectorates
 The tritons as a whole are not directly vassals to the [[Umaran Empire|Empire]], but these three outposts were granted to the [[Ornim Summerion|Grand Marquis]] command as an alliance treaty against the chalicans.
 
 In the wake of the tritons’ waning, the local sahuagin population has grown out of control.
-
 ### Vaaveliv
 Vaaveliv is one of the three triton towns near the coast of the Trawl. Unlike the other two, which are entirely beneath the sea, Vaaveliv is partly on the surface, build around a large blue hole. The tritons here coexist with a native [[Human|human]] population.
