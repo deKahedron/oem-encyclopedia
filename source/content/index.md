@@ -19,7 +19,7 @@ As you make your character, there are a few pages you should read that will help
 > [!info] ¿Vale, pero por qué no está en español?
 > El inglés es mi primer idioma y me sale más fácil escribir en inglés. Si hay cualquier cosa que no entendáis, escribidme y lo aclararé.
 > 
-> Algunos lugares, eventos etc. tienen nombres bastante diferentes en español. En cualquier caso en el que el nombre en español no sea una traducción directa del inglés, aparecerá la traducción como un subtítulo en cursiva. 
+> Algunos lugares, eventos etc. tienen nombres bastante diferentes en español. En cualquier caso en el que el nombre en español no sea una traducción directa del inglés, aparecerá la traducción como un subtítulo en cursiva. [[Glosario de Traducciones Indirectas (Español)|Aquí puedes encontrar un glosario de todas las traducciones indirectas.]]
 ### Important info about the setting
 * Oem is a single continent on the southern hemisphere of its planet. No one from Oem has ever visited any other lands and returned to tell about it.
 * The current year is 3438. If you are playing in the [[Harpers (Campaign)|Harpers campaign]], the exact date of the adventure will be available on the discord server.

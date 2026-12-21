@@ -26,4 +26,4 @@ Jenette Meirim is an adventurer and scion of [[House Meirim]].
 > 
 > // Appearances
 > [[Scars that Rhyme]] (PC)
-### First section
+### Life

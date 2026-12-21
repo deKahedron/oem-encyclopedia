@@ -1,3 +1,4 @@
+###### *Los Humos*
 The Fumes is a region in the southern Manilands, upriver from [[The Culvert|the Culvert]]. 
 
 Downriver from one of the largest [[Chalican|chalican]] [[Chalican Hive|hives]], a seemingly endless flow of fluorine residue mixes with the waters of the river Barklis, combusting in a yellow flame that produces oxygen and heat. For decades, the region was considered lost and uninhabitable; a permanent reminder of the impact of the chalican invasion.
