@@ -1,4 +1,4 @@
-Harring is a bird tamer who owns a travelling sideshow act called Harring's Harriers.
+Harring is a bird tamer who owns a travelling sideshow act called Harring's Harriers. He is the owner of [[Valthen (Falcon)|Valthen]].
 > [!infobox] Harring
 > ![](https://obsidian.md/images/2023-06-logo.png)
 > [Full miniature](https://www.heroforge.com)

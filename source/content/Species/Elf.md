@@ -33,8 +33,16 @@ Surnames: Al-Hamsa, Almeyar, En-Rachsa, Thumlekh, Zamazeera
 Wood elves are native to the deep forests of [[Hiamyth]] and [[Dûnar]]. They typically have pale, creamy skin and colourful hair in pastel, floral hues.
 
 Alongside the [[Sylvan]] language, wood elves brought with them the complicated court dynamics of the Feywild. Their society is feudal, mostly residing in or around large arboreal palaces in the woods and dominated by intrigue and ever-changing fashions. Wood elves are known for their fascinating, impractical weaponry and unusual physical performances.
-##### Wood elf names
-First names: Alvar, Claudia, Ethel, Ethna, Gwendolyn, Marko, Timo, Wendallia
+
+Each wood elf court is organised around a single, massive manor which houses the head of the court and their retainers and courtiers. Smaller manors pledge fealty to the main one, forming cultural alliances that each follow their own trends and adopt their own accents and mannerisms.
+##### Court of Flowers names
+First names: Colommo, Leretta, Nero
+Surnames: Corazzo, Incari, Saivatri
+##### Court of Silk names
+First names: Amajelein, Carheau, Jérië
+Surnames: Gerré, Lacord, Tunier
+##### Court of Wine names
+First names: Claudia, Ethel, Gwendolyn, Marko, Timo, Wendallia
 Surnames: Kankenfritz, Kirstein, Messerholdt, Naedalhauff, Summinburg
 ### Drow
 Drow, also known as *dark elves*, are elves native to the [[Underdark]]. They have white hair and dark, iridescent skin in desaturated hues ranging from blue to purple.
